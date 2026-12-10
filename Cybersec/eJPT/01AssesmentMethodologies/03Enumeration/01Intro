@@ -1,3 +1,6 @@
 1. Service enumeration
 2. User enumeration
 3. Share enumeration
+
+Metasploit Framework allows us to import the results from third-party-tools like nmap,
+into the msf database throught the metasploit console.
