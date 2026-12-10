@@ -2,6 +2,11 @@
 2. User enumeration
 3. Share enumeration
 
+The objective is extract and enumarate via scanning results, for gathering most informations as possible.
+
+Is very commontly seen 
+
+
 Metasploit Framework allows us to import the results from third-party-tools like nmap,
 into the msf database throught the metasploit console.
 
