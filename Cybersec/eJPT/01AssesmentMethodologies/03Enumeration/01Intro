@@ -19,7 +19,7 @@ we need to perform PostgreSQL database, because Metasploit database requires to 
 We need to input those commands on the terminal
 >service postgresql start
 >msfconsole
->workspace -a pentest_1 // use workspace -h to show the commands
+>workspace -a pentest_1 // create a new workspace that is call pentest_1, use workspace -h to show the commands
 >workspace pentest_1
 >db_status //To check the database status, in this case, it should output "Connected to msf. Connection type: postgresql."
 >db_import <file.xml> //Specify the PATH and the xml format file that we need to import
