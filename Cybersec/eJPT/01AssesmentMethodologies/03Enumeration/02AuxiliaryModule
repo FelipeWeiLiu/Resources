@@ -1,4 +1,9 @@
 Very used to perform functionality for instead, scanning, discovery and fuzzing.
 
 Auxiliary modules have nothing to do with exploits or payloads, it jus allows us to extract
-informations from a target system.
+informations from a target system, such as, enumerating information from services that are running 
+on the target.
+
+In the event that we gained a access from the server and that server is connected on another internal or private network,
+we can also use the server as a pivot option, perform port scanning and reconnaissance, in this case the msf auxiliary modules
+within this particular internal network, throught initially compromissed server.
