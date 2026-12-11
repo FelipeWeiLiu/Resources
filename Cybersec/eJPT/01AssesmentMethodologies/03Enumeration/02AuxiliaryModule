@@ -7,3 +7,6 @@ on the target.
 In the event that we gained a access from the server and that server is connected on another internal or private network,
 we can also use the server as a pivot option, perform port scanning and reconnaissance, in this case the msf auxiliary modules
 within this particular internal network, throught initially compromissed server.
+
+>search portscan
+>use auxiliary/scanner/portscan/tcp
