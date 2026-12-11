@@ -32,3 +32,5 @@ We need to input those commands on the terminal
 if we don't want to perform nmap externaly and then import the scanning results manually to the msf databases, we can also
 use db_nmap as a option to perform nmap within the msfconsole.
 >db_nmap -Pn -sS -sV -O <Target>
+
+>vulns //To list vulnerabilities
