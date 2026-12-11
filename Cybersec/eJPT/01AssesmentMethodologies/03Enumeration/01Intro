@@ -4,11 +4,14 @@
 
 The objective is extract and enumarate via scanning results, for gathering most informations as possible.
 
-Is very commontly seen 
+Is very commontly seen on the windows system, that our pings probes sended by nmap is blocked.
 
 
 Metasploit Framework allows us to import the results from third-party-tools like nmap,
 into the msf database throught the metasploit console.
+
+nmap -Pn -sS -sV -O <Target> -oX pentest_1 //To export nmap scanning results as a XML file,
+then import that file to msfconsole.
 
 To import the -oX, XML format file into our Metasploit Framework Database, 
 we need to perform PostgreSQL database, because Metasploit database requires to connect to the PostgreSQL.
