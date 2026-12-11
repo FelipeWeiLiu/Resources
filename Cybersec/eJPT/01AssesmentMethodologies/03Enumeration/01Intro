@@ -22,3 +22,6 @@ We need to input those commands on the terminal
 >db_import <file.xml> //Specify the PATH and the xml format file that we need to import
 >hosts //To show target information that we import with the xml format file on the previous step.
 >services // To show the open ports that is running on the target system that we import with the xml format file on the previous step.
+
+>sudo msfdb init
+>sudo msfdb start
