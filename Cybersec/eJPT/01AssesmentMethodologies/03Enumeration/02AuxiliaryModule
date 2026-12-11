@@ -1,1 +1,4 @@
+Very used to perform functionality for instead, scanning, discovery and fuzzing.
 
+Auxiliary modules have nothing to do with exploits or payloads, it jus allows us to extract
+informations.
