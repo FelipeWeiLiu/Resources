@@ -1,4 +1,4 @@
-meterpreter>background //To put a meterpreter session to background
+meterpreter>background //To background the meterpreter session.
 meterpreter>sessions //To show all sessions that is running or created
 
 
