@@ -4,3 +4,4 @@ Using msf auxiliary module to enumarete as much information as possible from the
 >msfdb init
 >msfconsole
 msf>search type:auxiliary name:ftp //To specify particular cases
+msf>use auxiliary/scanner/ftp_version
