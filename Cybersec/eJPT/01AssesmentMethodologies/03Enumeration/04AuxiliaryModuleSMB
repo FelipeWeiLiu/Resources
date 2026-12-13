@@ -9,3 +9,12 @@ msf>search type:auxiliary name:smb
 msf>use auxiliary/scanner/smb/smb_version
 Terminal Output: Host could not be identified: Windows 6.1 (Samba 4.3.11-Ubuntu)
 //Here we ensure that the target is running on Ubuntu (Linux distribution), using samba.
+
+//Once we've been identidied SMB version, we can try to enumerate users
+msf>search type:auxiliary search:smb
+msf>use auxiliary/scanner/smb/smb_enumusers
+msf>run
+Terminal Output: John, elie, aisha, shawn, emma, admin
+
+//We go on with enumerating shares
+msf>use auxiliary/scanner/smb/smb_enumshares
