@@ -3,6 +3,8 @@ Using msf auxiliary module to enumarete as much information as possible from the
 >service postgresql start
 >msfdb init
 >msfconsole
+msf>search portscan
+msf>use auxiliary/scanner/portscan/tcp
 msf>search type:auxiliary name:ftp //To specify particular cases
 msf>use auxiliary/scanner/ftp_version
 Terminal Output, FTP Banner: "220 ProFTPD 1.3.5a Server (AttackDefense-FTP) ..."
