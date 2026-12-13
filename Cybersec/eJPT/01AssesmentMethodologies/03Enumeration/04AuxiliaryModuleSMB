@@ -3,3 +3,5 @@ A network file sharing protocol that is used to facilitate the sharing of files 
 between computer on a local network.
 
 Samba (Linux implementation of smb)
+
+setg RHOSTS <Target>  //To set up our target IP to a global variable that facilities memorize.
