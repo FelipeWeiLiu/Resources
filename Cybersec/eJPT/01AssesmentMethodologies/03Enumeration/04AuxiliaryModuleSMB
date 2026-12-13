@@ -34,7 +34,7 @@ msf>set STOP_ON_SUCCESS true
 Terminal Output: Success'.\admin:password'
 
 //We try to access smbclient with previous credentials and listing sharenames(listing).
->smbclient -L \\\\<TARGET>\\ -U admin //Listing shares
-//Now we can also try to access sharing files.
+>smbclient -L \\\\<TARGET>\\ -U admin
+//Now we can also try to access sharing files using the previously credential.
 >smbclient \\\\<TARGET>\\public -U admin
 >smbclient \\\\<TARGET>\\john -U admin
