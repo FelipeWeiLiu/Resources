@@ -20,3 +20,5 @@ Terminal Output: John, elie, aisha, shawn, emma, admin
 msf>use auxiliary/scanner/smb/smb_enumshares
 msf>set ShowFiles true
 msf>run
+Terminal Output: - public - (DS), - john - (DS).....
+//We can access these shares (Disks Shares) if we get legitimate credentials
