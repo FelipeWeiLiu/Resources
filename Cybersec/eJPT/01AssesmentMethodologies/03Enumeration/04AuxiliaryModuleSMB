@@ -18,3 +18,5 @@ Terminal Output: John, elie, aisha, shawn, emma, admin
 
 //We go on with enumerating shares
 msf>use auxiliary/scanner/smb/smb_enumshares
+msf>set ShowFiles true
+msf>run
