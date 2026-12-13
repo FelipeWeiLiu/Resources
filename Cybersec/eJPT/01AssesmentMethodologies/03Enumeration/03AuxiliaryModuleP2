@@ -14,3 +14,5 @@ msf>search ProFTPD
 msf>search type:auxiliary name:ftp
 msf>use auxiliary/scanner/ftp/ftp_login
 //We need to provide a password list and a username list that we want to perform bruteforce with.
+msf>set USER_FILE <PATH>
+  msf>set USER_FILE /usr/share/metasploit-framework/data/wordlist/common_users.txt //In this event, we can specify and use metasploit in-built username list
