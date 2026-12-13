@@ -1,1 +1,4 @@
+Using msf auxiliary module to enumarete as much information as possible from the FTP service.
 
+>service postgresql start
+>msfdb
