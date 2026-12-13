@@ -30,3 +30,4 @@ msf>search smb_login
 msf>use 1
 msf>set SMBUser admin
 msf>set PASS_FILE /usr/share/metasploit-framework/data/wordlists/unix_passwords.txt
+msf>set STOP_ON_SUCCESS true
