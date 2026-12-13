@@ -8,6 +8,8 @@ Auxiliary modules have nothing to do with exploits or payloads, it jus allows us
 informations from a target system, such as, enumerating information from services that are running 
 on the target.
 
+Auxiliary modules can be run during the post-exploitation phase on internal networks.
+
 In the event that we gained a access from the server and that server is connected on another internal or private network,
 we can also use the server as a pivot option, perform port scanning and reconnaissance, in this case the msf auxiliary modules
 within this particular internal network, throught initially compromissed server.
