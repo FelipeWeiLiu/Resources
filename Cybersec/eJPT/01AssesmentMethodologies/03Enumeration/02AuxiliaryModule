@@ -8,9 +8,11 @@ In the event that we gained a access from the server and that server is connecte
 we can also use the server as a pivot option, perform port scanning and reconnaissance, in this case the msf auxiliary modules
 within this particular internal network, throught initially compromissed server.
 
->search portscan
->use auxiliary/scanner/portscan/tcp
->show options
->set RHOSTS <Target>
->run
->curl <Target> //Send HTTP Request using curl to a target system, capture HTTP response from target and output to the terminal. 
+msf>search portscan
+msf>use auxiliary/scanner/portscan/tcp
+msf>show options
+msf>set RHOSTS <Target>
+msf>run
+msf>curl <Target> //Send HTTP Request using curl to a target system, capture HTTP response from target and output to the terminal. 
+
+meterpreter>sysinfo
