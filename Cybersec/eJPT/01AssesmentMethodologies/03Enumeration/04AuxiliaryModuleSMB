@@ -1,3 +1,5 @@
 SMB (Server Message Block) PORT 445 or 139(Old windows versions, net-bios) //Sharing Files
 A network file sharing protocol that is used to facilitate the sharing of files and periferals(such as printer)
 between computer on a local network.
+
+Samba (Linux implementation of smb)
