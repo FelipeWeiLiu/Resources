@@ -1,3 +1,7 @@
+meterpreter>background //To put a meterpreter session to background
+meterpreter>sessions //To show all sessions that is running or created
+
+
 Very used to perform functionality for instead, scanning, discovery and fuzzing.
 
 Auxiliary modules have nothing to do with exploits or payloads, it jus allows us to extract
@@ -18,4 +22,4 @@ msf>curl <Target> //Send HTTP Request using curl to a target system, capture HTT
 meterpreter>sysinfo //Output that the target is running with Linux
 meterpreter>shell //To open a shell session
 > /bin/bash -i //Open bash session
-meterpreter>run autoroute -s <TargetNetwork>
+meterpreter>run autoroute -s <TargetNetwork> //Pivoting
