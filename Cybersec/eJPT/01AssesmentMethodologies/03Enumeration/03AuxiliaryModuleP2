@@ -13,3 +13,4 @@ msf>search ProFTPD
 //try to use brute force
 msf>search type:auxiliary name:ftp
 msf>use auxiliary/scanner/ftp/ftp_login
+//We need to provide a password list and a username list that we want to perform bruteforce with.
