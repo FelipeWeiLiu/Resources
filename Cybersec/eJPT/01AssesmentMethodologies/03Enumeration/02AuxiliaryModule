@@ -10,3 +10,7 @@ within this particular internal network, throught initially compromissed server.
 
 >search portscan
 >use auxiliary/scanner/portscan/tcp
+>show options
+>set RHOSTS <Target>
+>run
+>curl <Target> //Send HTTP Request using curl to a target system, capture HTTP response from target and output to the terminal. 
