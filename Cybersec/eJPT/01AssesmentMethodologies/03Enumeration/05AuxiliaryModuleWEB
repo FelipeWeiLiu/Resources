@@ -1,4 +1,5 @@
 PATH: /usr/share/wordlists
+PATH 2: /usr/share/metasploit-framework/data/wordlists/
 Fuzzing: Directory brute force: auxiliary/scanner/http/dir_scanner
 
 We can also perform msf auxiliary module to enumerate and gather web server information,
