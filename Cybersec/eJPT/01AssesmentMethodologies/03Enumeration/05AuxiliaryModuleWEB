@@ -24,3 +24,20 @@ Terminal output: http header: Index of /data
 /* When a client want to access a particular directory with a http request and within this directory has no available default index,
 as a misconfigured event, Apache will dynamically generate an html page with all content that is stoled under this particular directory, 
 and show to client as a http response. */
+
+/var/www/html/
+  index.html
+  robots.txt
+  data/
+    backup.zip
+    users.txt
+    database.sql
+  secure/
+    index.html
+
+If DocumentRoot -> /var/www/html
+URL PATH -> Server Local Path:
+/ -> /var/www/html/
+/robots.txt -> /var/www/html/robots.txt
+/data/ -> /var/www/html/data/
+/secure/ -> /var/www/html/secure/
