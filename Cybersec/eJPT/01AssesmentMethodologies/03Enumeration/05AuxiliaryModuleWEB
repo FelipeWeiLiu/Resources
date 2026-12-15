@@ -1,1 +1,7 @@
+We can also perform msf auxiliary module to enumerate and gather web server information,
+for instead, to indentify the web server version, what techniques are using at the web server, what is running on the web service etc.
 
+Set up global variable
+msf>setg RHOSTS <Target>
+msf>setg RHOST <Target>
+msf>search type:auxiliary name:http
