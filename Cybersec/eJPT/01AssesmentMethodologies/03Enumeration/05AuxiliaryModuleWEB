@@ -26,6 +26,10 @@ Terminal output: 401 Unauthorized
 /* That means this directory is protected by  authentication form. If we try to access this directory with browser, we
 typically need to provide an available credential to gained an access to this directory. */
 
+We now perform a directory brute force, with the objective for finding hidden directories that can not be access.
+msf>search dir_scanner
+msf>use auxiliary/scanner/http/dir_scanner
+
 
 How does Directory Listing in essencially works
 When a client want to access a particular directory with a http request and within this directory has no available default index setting up,
