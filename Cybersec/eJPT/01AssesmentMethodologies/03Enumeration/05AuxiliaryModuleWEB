@@ -36,8 +36,12 @@ and show to client as a http response. */
     index.html
 
 If DocumentRoot -> /var/www/html
-URL PATH -> Server Local Path:
+<URL PATH> -> <Server Local Path>:
 / -> /var/www/html/
 /robots.txt -> /var/www/html/robots.txt
 /data/ -> /var/www/html/data/
 /secure/ -> /var/www/html/secure/
+
+curl http://192.140.160.3/data -> GET /data/ HTTP/1.1
+Apache uses the DocumentRoot to resolve the requestes URL path to its corresponding location
+stoled in the server's local sile system(Server Local Path).
