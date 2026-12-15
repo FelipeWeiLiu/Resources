@@ -24,7 +24,7 @@ Terminal output: http header: Index of /data
 msf>curl http://<Target>/secure/
 Terminal output: 401 Unauthorized
 /* That means this directory is protected by  authentication form. If we try to access this directory with browser, we
-typically need to provide an available credential. */
+typically need to provide an available credential to gained an access to this directory. */
 
 
 How does Directory Listing in essencially works
