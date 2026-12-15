@@ -12,3 +12,15 @@ Enumeration in regards the http headers
 how this http server has been configured.
 msf>search http_header
 msf>use auxiliary/scanner/http/http_header
+
+Perform enumeration in regards for a few hidden directories that we may not access.
+msf>search robots_txt
+msf>use auxiliary/scanner/http/robots_txt
+msf>run
+Terminal output: Disallow /data, /secure
+msf>curl http://<Target>/data
+Terminal output: http header: Index of /data
+//That means the directory listing has been enabled
+/* When a client want to access a particular directory with a http request and within this directory has no available default index,
+as a misconfigured event, Apache will dynamically generate an html page with all content that is stoled under this particular directory, 
+and show to client as a http response. */
