@@ -1,3 +1,5 @@
+Directory brute force: auxiliary/scanner/http/dir_scanner
+
 We can also perform msf auxiliary module to enumerate and gather web server information,
 for instead, to indentify the web server version, what techniques are using at the web server, what is running on the web service etc.
 
