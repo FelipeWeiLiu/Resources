@@ -21,9 +21,10 @@ Terminal output: Disallow /data, /secure
 msf>curl http://<Target>/data
 Terminal output: http header: Index of /data
 //That means the directory listing has been enabled
-/* When a client want to access a particular directory with a http request and within this directory has no available default index,
-as a misconfigured event, Apache will dynamically generate an html page with all content that is stoled under this particular directory, 
-and show to client as a http response. */
+
+/* When a client want to access a particular directory with a http request and within this directory has no available default index setting up,
+as a misconfigured event(enables mod_autoindex), Apache will dynamically generate an html page with all content that is stoled under this 
+particular directory, and show to client as a http response. */
 
 /var/www/html/
   index.html
@@ -43,9 +44,23 @@ If DocumentRoot -> /var/www/html
 /secure/ -> /var/www/html/secure/
 
 curl http://192.140.160.3/data -> GET /data/ HTTP/1.1
-Apache uses the DocumentRoot to resolve the requestes URL path to its corresponding location
-stoled in the server's local sile system(Server Local Path). -> /var/www/html/data/
+Apache uses the DocumentRoot to resolve: the requestes URL path to its corresponding location
+stoled in the server's local file system(Server Local Path). -> /var/www/html/data/
 
 At this point, Apache determines that the client is requesting a directory rather than(而不是) a specific or a particular file.
 
 Apache looks for(寻找) a default index file based on the DirectoryIndex directive(配置命令).
+/var/www/html/data/index.html
+/var/www/html/data/index.php
+....
+
+If --> available default index --> response
+Else --> mod_autoindex
+<Directory /var/www/html/data>
+    Options +Indexes //Enables Directory Listing
+    Require all granted //Accessable for everyone
+</Directory>
+
+In the event that no default index has been setting up, and enables directory listing, 
+mod_autoindex The mod_autoindex module then reads the directory entries and generates an HTML page containing file names, 
+links, file sizes, and modification times according to its configuration.
