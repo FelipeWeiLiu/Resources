@@ -47,6 +47,14 @@ msf>set AUTH_URI /secure/
 msf>unset USERPASS_FILE
 msf>set USER_FILE /usr/share/metasploit-framework/data/wordlists/namelist.txt
 msf>set PASS_FILE /usr/share/metasploit-framework/data/wordlists/unix_passwords.txt
+msf>set VERBOSE false //To prevent all failed requests output.
+msf>run
+
+We can also try to perform enumerating users in order to identify specific usernames to narrow down the brute force.
+msf>search apache_userdir_enum
+msf>use auxiliary/scanner/http/apache_userdir_enum
+msf>info
+msf>set USER_FILE /usr/share/metasploit-framework/data/wordlists/common_users.txt
 msf>run
 
 
