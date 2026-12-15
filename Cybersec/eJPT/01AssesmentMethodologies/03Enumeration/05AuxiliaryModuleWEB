@@ -44,4 +44,8 @@ If DocumentRoot -> /var/www/html
 
 curl http://192.140.160.3/data -> GET /data/ HTTP/1.1
 Apache uses the DocumentRoot to resolve the requestes URL path to its corresponding location
-stoled in the server's local sile system(Server Local Path).
+stoled in the server's local sile system(Server Local Path). -> /var/www/html/data/
+
+At this point, Apache determines that the client is requesting a directory rather than(而不是) a specific or a particular file.
+
+Apache looks for(寻找) a default index file based on the DirectoryIndex directive(配置命令).
