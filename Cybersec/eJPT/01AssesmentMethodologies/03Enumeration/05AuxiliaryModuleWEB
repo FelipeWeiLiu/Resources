@@ -18,10 +18,16 @@ msf>search robots_txt
 msf>use auxiliary/scanner/http/robots_txt
 msf>run
 Terminal output: Disallow /data, /secure
-msf>curl http://<Target>/data
+msf>curl http://<Target>/data/
 Terminal output: http header: Index of /data
 //That means the directory listing has been enabled, typically used for download pages (sharing to other users).
+msf>curl http://<Target>/secure/
+Terminal output: 401 Unauthorized
+/* That means this directory is protected by  authentication form. If we try to access this directory with browser, we
+typically need to provide an available credential. */
 
+
+How does Directory Listing in essencially works
 When a client want to access a particular directory with a http request and within this directory has no available default index setting up,
 as a misconfigured event(enables mod_autoindex), Apache will dynamically generate an html page with all content that is stoled under this 
 particular directory, and show to client as a http response.
