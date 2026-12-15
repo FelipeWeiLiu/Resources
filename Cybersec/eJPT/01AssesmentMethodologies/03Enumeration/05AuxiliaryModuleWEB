@@ -22,9 +22,9 @@ msf>curl http://<Target>/data
 Terminal output: http header: Index of /data
 //That means the directory listing has been enabled
 
-/* When a client want to access a particular directory with a http request and within this directory has no available default index setting up,
+When a client want to access a particular directory with a http request and within this directory has no available default index setting up,
 as a misconfigured event(enables mod_autoindex), Apache will dynamically generate an html page with all content that is stoled under this 
-particular directory, and show to client as a http response. */
+particular directory, and show to client as a http response.
 
 /var/www/html/
   index.html
