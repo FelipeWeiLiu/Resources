@@ -5,3 +5,10 @@ Set up global variable
 msf>setg RHOSTS <Target>
 msf>setg RHOST <Target>
 msf>search type:auxiliary name:http
+msf>use auxiliary/scanner/http/http_version
+
+Enumeration in regards the http headers
+//Give us a sort of ideas of http versions as well as some additionals informations, this depends on
+how this http server has been configured.
+msf>search http_header
+msf>use auxiliary/scanner/http/http_header
