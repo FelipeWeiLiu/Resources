@@ -43,7 +43,7 @@ If DocumentRoot -> /var/www/html
 /data/ -> /var/www/html/data/
 /secure/ -> /var/www/html/secure/
 
-curl http://192.140.160.3/data -> GET /data/ HTTP/1.1
+>curl http://192.140.160.3/data -> GET /data/ HTTP/1.1
 Apache uses the DocumentRoot to resolve: the requestes URL path to its corresponding location
 stoled in the server's local file system(Server Local Path). -> /var/www/html/data/
 
@@ -62,5 +62,5 @@ Else --> mod_autoindex
 </Directory>
 
 In the event that no default index has been setting up, and enables directory listing, 
-mod_autoindex The mod_autoindex module then reads the directory entries and generates an HTML page containing file names, 
+the mod_autoindex module then reads the directory entries and generates an HTML page containing file names, 
 links, file sizes, and modification times according to its configuration.
