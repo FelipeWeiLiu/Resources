@@ -20,7 +20,7 @@ msf>run
 Terminal output: Disallow /data, /secure
 msf>curl http://<Target>/data
 Terminal output: http header: Index of /data
-//That means the directory listing has been enabled, typically used for download pages (to public).
+//That means the directory listing has been enabled, typically used for download pages (sharing to other users).
 
 When a client want to access a particular directory with a http request and within this directory has no available default index setting up,
 as a misconfigured event(enables mod_autoindex), Apache will dynamically generate an html page with all content that is stoled under this 
