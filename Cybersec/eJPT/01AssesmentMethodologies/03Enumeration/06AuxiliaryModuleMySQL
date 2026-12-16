@@ -1,1 +1,16 @@
 MySQL by default PORT 3306
+
+msf>search portscan
+msf>use auxiliary/scanner/portscan/tcp
+msf>run
+msf>search type:auxiliary name:mysql
+msf>use auxiliary/scanner/mysql/mysql_version
+msf>run
+
+When we need to come down further enumeration to MySQL we need some access to the database server
+throught the exploit in regards to this MySQL version.
+We can also perform a brute force attack to identify available credentials.
+msf>search mysql_login
+msf>use auxiliary/scanner/mysql/mysql_login
+msf>set USERNAME root
+msf>
