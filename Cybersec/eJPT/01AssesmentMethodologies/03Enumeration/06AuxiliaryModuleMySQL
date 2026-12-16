@@ -37,3 +37,5 @@ msf>use auxiliary/scanner/mysql/mysql_schemadump
 
 msf>loot //To show credentials that we've been gathered.
 msf>creds //To show credentials that we've been gathered.
+
+>mysql -h <Target> -u <Username> -p
