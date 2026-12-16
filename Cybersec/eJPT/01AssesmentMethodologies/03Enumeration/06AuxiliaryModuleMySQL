@@ -36,3 +36,4 @@ msf>use auxiliary/scanner/mysql/mysql_schemadump
 //Set username, password and run.
 
 msf>loot //To show credentials that we've been gathered.
+msf>creds //To show credentials that we've been gathered.
