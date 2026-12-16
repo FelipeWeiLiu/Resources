@@ -29,3 +29,10 @@ msf>search mysql_sql
 msf>use auxiliary/admin/mysql/mysql_sql
 msf>set SQL show databases; //Send "show databases" as a query to MySQL databases
 msf>run
+
+Perform mysql_schemadump module to display all databases and tables under databases
+msf>search mysql_schemadump
+msf>use auxiliary/scanner/mysql/mysql_schemadump
+//Set username, password and run.
+
+msf>loot //To show credentials that we've been gathered.
